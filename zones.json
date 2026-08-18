@@ -1,0 +1,11 @@
+{
+  "_note": "Illustrative zone boundaries approximating general areas of Raipur, Chhattisgarh, India, for this exercise. Not official municipal ward boundaries.",
+  "city": "Raipur, Chhattisgarh, India",
+  "zones": [
+    {"zone_id": 1, "name": "Zone_1_South_Mowa_Tatibandh",      "lat_min": 21.18, "lat_max": 21.21, "lon_min": 81.55, "lon_max": 81.72},
+    {"zone_id": 2, "name": "Zone_2_Telibandha_ShankarNagar",   "lat_min": 21.21, "lat_max": 21.24, "lon_min": 81.55, "lon_max": 81.72},
+    {"zone_id": 3, "name": "Zone_3_CivilLines_Pandri_Central", "lat_min": 21.24, "lat_max": 21.27, "lon_min": 81.55, "lon_max": 81.72},
+    {"zone_id": 4, "name": "Zone_4_DevendraNagar_Amanaka",     "lat_min": 21.27, "lat_max": 21.30, "lon_min": 81.55, "lon_max": 81.72},
+    {"zone_id": 5, "name": "Zone_5_North_Gudhiyari_Outer",     "lat_min": 21.30, "lat_max": 21.33, "lon_min": 81.55, "lon_max": 81.72}
+  ]
+}
